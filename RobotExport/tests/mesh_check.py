@@ -1,3 +1,4 @@
+# Author: Yangzhi
 # SPDX-License-Identifier: GPL-3.0-or-later
 
 """Optional regression test on a local folder of STL files. No third-party data distributed."""

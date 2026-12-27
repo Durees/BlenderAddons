@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# Author: Yangzhi
+# SPDX-License-Identifier: MIT OR GPL-3.0-or-later
+
 """
 创建正确结构的Blender插件ZIP包
 """
@@ -18,14 +21,15 @@ def create_correct_zip():
         "__init__.py",
         "operators.py", 
         "panels.py",
-        "utils.py"
+        "utils.py",
+        "LICENSE",
+        "LICENSE-GPL-3.0-or-later",
     ]
     
     # 文档文件
     doc_files = [
         "README.md",
-        "INSTALL.md",
-        "LICENSE"
+        "INSTALL.md"
     ]
     
     # 可选文件
@@ -76,6 +80,8 @@ def create_correct_zip():
             # 4. 添加安装说明
             install_note = """Material Connection Validator - Blender Add-on
 Version: 1.0.0
+Author: Yangzhi
+License: MIT OR GPL-3.0-or-later
 
 INSTALLATION:
 1. In Blender, go to Edit > Preferences > Add-ons

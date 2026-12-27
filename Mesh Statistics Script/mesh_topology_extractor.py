@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Author: Yangzhi
+# SPDX-License-Identifier: MIT
+
 """
 3D 网格拓扑特征提取脚本
 =======================

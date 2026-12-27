@@ -5,13 +5,13 @@
 ### 方法一：通过 Blender 界面安装（推荐）
 
 1. **下载插件包**
-   - 从发布页面下载 `material_connection_validator.zip` 文件
+   - 从仓库的 Material 目录下载 `material_connection_validator_v1.0.0_correct.zip` 文件
 
 2. **在 Blender 中安装**
    - 打开 Blender
    - 进入 `编辑(Edit) > 偏好设置(Preferences) > 插件(Add-ons)`
    - 点击右上角的 `安装(Install)` 按钮
-   - 选择下载的 `material_connection_validator.zip` 文件
+   - 选择下载的 `material_connection_validator_v1.0.0_correct.zip` 文件
    - 点击 `安装插件(Install Add-on)`
 
 3. **启用插件**
@@ -23,7 +23,7 @@
 
 1. **解压文件**
    ```bash
-   unzip material_connection_validator.zip -d ~/blender_addons/
+   unzip material_connection_validator_v1.0.0_correct.zip -d ~/blender_addons/
    ```
 
 2. **复制到插件目录**
@@ -65,16 +65,16 @@
 
 1. **克隆或下载源代码**
    ```bash
-   git clone https://github.com/yourusername/material-connection-validator.git
+   git clone https://github.com/Durees/BlenderAddons.git
    ```
 
 2. **创建符号链接到插件目录**
    ```bash
    # macOS/Linux
-   ln -s $(pwd)/material_connection_validator "/Users/[用户名]/Library/Application Support/Blender/[版本]/scripts/addons/material_connection_validator"
+   ln -s "$(pwd)/BlenderAddons/Material" "/Users/[用户名]/Library/Application Support/Blender/[版本]/scripts/addons/material_connection_validator"
    
    # Windows (以管理员身份运行)
-   mklink /D "C:\Users\[用户名]\AppData\Roaming\Blender Foundation\Blender\[版本]\scripts\addons\material_connection_validator" "[完整路径]\material_connection_validator"
+   mklink /D "C:\Users\[用户名]\AppData\Roaming\Blender Foundation\Blender\[版本]\scripts\addons\material_connection_validator" "[完整路径]\BlenderAddons\Material"
    ```
 
 3. **启用插件**

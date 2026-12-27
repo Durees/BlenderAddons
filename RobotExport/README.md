@@ -1,5 +1,7 @@
 # Robot Export · SolidCraft URDF Sync 1.2
 
+作者 [Yangzhi (@Durees)](https://github.com/Durees) · [GPL-3.0-or-later](LICENSE)
+
 在 Blender 中跟随 SolidCraft 的关节姿态，优化机械网格，制作 UV 和材质，再从同一个场景导出 OpenUSD、MJCF 和打包的 Blender 工程。
 
 实测环境为 macOS、Blender 4.5.1 LTS、Phobos、SolidCraft 0.73.0。桌面同步调用本机 SolidCraft CLI 和回环控制接口，按 macOS 版路径发现程序。导出模块使用 Blender 内置的 Python、NumPy 和 pxr。独立验收时才需要外部 MuJoCo 和 OpenUSD Python 环境。

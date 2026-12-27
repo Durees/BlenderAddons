@@ -1,3 +1,4 @@
+# Author: Yangzhi
 # SPDX-License-Identifier: GPL-3.0-or-later
 
 """Run after opening the example SCARA.blend, via Blender --python."""

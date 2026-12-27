@@ -1,3 +1,6 @@
+# Author: Yangzhi
+# SPDX-License-Identifier: MIT OR GPL-3.0-or-later
+
 """
 Material Connection Validator 测试脚本
 用于测试插件的基本功能

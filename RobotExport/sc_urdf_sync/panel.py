@@ -1,3 +1,4 @@
+# Author: Yangzhi
 # SPDX-License-Identifier: GPL-3.0-or-later
 
 """Non-destructive export entry point. Production assets are made in a clean process."""

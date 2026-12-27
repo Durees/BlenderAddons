@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# Author: Yangzhi
+# SPDX-License-Identifier: MIT OR GPL-3.0-or-later
+
 """
 Material Connection Validator 打包脚本
 用于创建可直接安装的Blender插件包
@@ -24,14 +27,15 @@ def create_zip_package():
         "__init__.py",
         "operators.py",
         "panels.py",
-        "utils.py"
+        "utils.py",
+        "LICENSE",
+        "LICENSE-GPL-3.0-or-later",
     ]
     
     # 文档文件（可选包含）
     doc_files = [
         "README.md",
-        "INSTALL.md",
-        "LICENSE"
+        "INSTALL.md"
     ]
     
     # 可选文件（如果存在）
@@ -95,7 +99,8 @@ def create_zip_package():
             # 添加插件信息文件到根目录
             plugin_info = f"""Plugin: Material Connection Validator
 Version: {version}
-Author: Your Name
+Author: Yangzhi
+License: MIT OR GPL-3.0-or-later
 Blender: 3.0+
 Description: 检测材质节点连接不正确的工具
 Installation: In Blender, go to Edit > Preferences > Add-ons, click Install and select this ZIP file.
@@ -135,6 +140,10 @@ def create_directory_package():
     
     print(f"正在创建目录包: {target_dir}/")
     
+    for license_path in ("LICENSE", "LICENSE-GPL-3.0-or-later"):
+        if not Path(license_path).is_file():
+            raise FileNotFoundError(license_path)
+
     # 如果目录已存在，先删除
     if os.path.exists(target_dir):
         shutil.rmtree(target_dir)
@@ -150,6 +159,8 @@ def create_directory_package():
         "utils.py",
         "README.md",
         "INSTALL.md",
+        "LICENSE",
+        "LICENSE-GPL-3.0-or-later",
         "test_material_validator.py"
     ]
     
@@ -157,34 +168,6 @@ def create_directory_package():
         if os.path.exists(file):
             print(f"复制: {file}")
             shutil.copy2(file, target_dir)
-    
-    # 创建LICENSE文件（如果不存在）
-    license_file = os.path.join(target_dir, "LICENSE")
-    if not os.path.exists("LICENSE"):
-        with open(license_file, 'w') as f:
-            f.write("""MIT License
-
-Copyright (c) 2024 Your Name
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-""")
-        print("创建: LICENSE (MIT许可证)")
     
     print(f"\n目录包创建完成: {target_dir}/")
     print(f"可以复制到Blender插件目录: scripts/addons/{plugin_name}/")
@@ -197,7 +180,8 @@ def verify_package():
     print("验证插件包内容...")
     
     # 检查必需文件
-    required_files = ["__init__.py", "operators.py", "panels.py", "utils.py"]
+    required_files = ["__init__.py", "operators.py", "panels.py", "utils.py",
+                      "LICENSE", "LICENSE-GPL-3.0-or-later"]
     
     for file in required_files:
         if not os.path.exists(file):

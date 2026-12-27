@@ -1,3 +1,6 @@
+# Author: Yangzhi
+# SPDX-License-Identifier: MIT OR GPL-3.0-or-later
+
 """
 工具函数 - 材质连接检测的辅助函数
 """

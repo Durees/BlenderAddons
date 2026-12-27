@@ -1,7 +1,10 @@
+# Author: Yangzhi
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """
 批量独立Smart UV Project脚本
 版本: 1.0
-作者: 基于UV快速展开工具（增强版）
+来源: 基于 UV 快速展开工具（增强版）
 描述: 对选中的多个网格物体分别执行独立的Smart UV Project，每个物体都有自己的0-1 UV空间
 """
 

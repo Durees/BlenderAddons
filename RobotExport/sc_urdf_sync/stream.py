@@ -1,3 +1,4 @@
+# Author: Yangzhi
 # SPDX-License-Identifier: GPL-3.0-or-later
 
 """Private, read-only MCP session. Stream numeric poses on a local pipe."""

@@ -1,3 +1,6 @@
+# Author: Yangzhi
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """
 Blender 自动化减面处理脚本 (双模式)
 ====================================

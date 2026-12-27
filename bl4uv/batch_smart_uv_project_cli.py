@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# Author: Yangzhi
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """
 批量 Smart UV Project — 终端 CLI 版本
 ========================================

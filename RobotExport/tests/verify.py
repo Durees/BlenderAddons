@@ -1,3 +1,4 @@
+# Author: Yangzhi
 # SPDX-License-Identifier: GPL-3.0-or-later
 
 """Offline acceptance checks for the sample. No Blender or Isaac Sim required."""

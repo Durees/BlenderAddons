@@ -1,3 +1,4 @@
+# Author: Yangzhi
 # SPDX-License-Identifier: GPL-3.0-or-later
 
 """Create a SolidCraft display/kinematics copy. Never rewrite a source URDF."""

@@ -1,3 +1,6 @@
+# Author: Yangzhi
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 import bpy
 import os
 import traceback

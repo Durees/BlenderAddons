@@ -1,3 +1,4 @@
+# Author: Yangzhi
 # SPDX-License-Identifier: GPL-3.0-or-later
 
 """One local SolidCraft MCP session. No HTTP, credentials or shell."""

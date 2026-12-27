@@ -1,3 +1,6 @@
+# Author: Yangzhi
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """
 调试UV问题脚本
 用于诊断为什么多物体的UV会被压缩到同一个0-1空间中

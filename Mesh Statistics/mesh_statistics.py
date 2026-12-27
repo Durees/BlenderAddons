@@ -1,6 +1,9 @@
+# Author: Yangzhi
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 bl_info = {
     "name": "网格统计计算器",
-    "author": "Your Name",
+    "author": "Yangzhi",
     "version": (1, 0),
     "blender": (3, 0, 0),
     "location": "View3D > Sidebar > Mesh Stats",

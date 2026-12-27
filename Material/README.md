@@ -2,6 +2,8 @@
 
 一个用于检测材质节点连接不正确的 Blender 插件。该插件可以帮助您发现材质节点图中的常见问题，如缺失连接、类型不匹配、循环依赖和未使用节点。
 
+作者 [Yangzhi (@Durees)](https://github.com/Durees) · [双许可说明](#许可证)
+
 ## 功能特性
 
 - **自动检测**：一键扫描场景中所有材质的节点连接问题
@@ -17,8 +19,10 @@
 
 ## 安装方法
 
+推荐使用下方的 ZIP 安装包。仓库中两个以 `_single.py` 结尾的旧脚本内容不完整，未包含在安装包中。
+
 ### 方法一：通过 Blender 安装
-1. 下载 `material_connection_validator.zip` 文件
+1. 下载 [material_connection_validator_v1.0.0_correct.zip](https://github.com/Durees/BlenderAddons/raw/refs/heads/main/Material/material_connection_validator_v1.0.0_correct.zip)，或在 Material 目录运行 `python3 create_zip.py` 生成安装包
 2. 打开 Blender，进入 `编辑(Edit) > 偏好设置(Preferences) > 插件(Add-ons)`
 3. 点击 `安装(Install)`，选择下载的 zip 文件
 4. 在插件列表中搜索 "Material Connection Validator" 并启用
@@ -144,7 +148,7 @@ blender --python test_material_validator.py
 
 ## 许可证
 
-本项目采用 MIT 许可证。详见 LICENSE 文件。
+本项目采用双许可 `MIT OR GPL-3.0-or-later`。你可以选择 [MIT](LICENSE)，也可以选择 [GNU GPL 第 3 版或任何后续版本](LICENSE-GPL-3.0-or-later)。安装包包含两份许可全文，并保留 Material Connection Validator Contributors 的原始 MIT 版权声明。
 
 ## 贡献
 
@@ -156,8 +160,7 @@ blender --python test_material_validator.py
 
 ## 联系方式
 
-- 作者：Your Name
-- 问题跟踪：[GitHub Issues](https://github.com/yourusername/material-connection-validator/issues)
+- 问题跟踪：[GitHub Issues](https://github.com/Durees/BlenderAddons/issues)
 
 ## 更新日志
 

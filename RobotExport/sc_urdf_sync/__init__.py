@@ -1,8 +1,9 @@
+# Author: Yangzhi
 # SPDX-License-Identifier: GPL-3.0-or-later
 
 bl_info = {
     "name": "SolidCraft URDF Sync",
-    "author": "Codex",
+    "author": "Yangzhi",
     "version": (1, 2, 0),
     "blender": (4, 5, 0),
     "location": "3D Viewport > Sidebar > SolidCraft",

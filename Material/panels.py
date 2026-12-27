@@ -1,3 +1,6 @@
+# Author: Yangzhi
+# SPDX-License-Identifier: MIT OR GPL-3.0-or-later
+
 """
 面板定义 - 用户界面
 """

@@ -1,3 +1,6 @@
+# Author: Yangzhi
+# SPDX-License-Identifier: MIT OR GPL-3.0-or-later
+
 """
 操作符定义 - 包含材质验证的主要逻辑
 """

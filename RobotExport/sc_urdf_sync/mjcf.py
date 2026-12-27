@@ -1,3 +1,4 @@
+# Author: Yangzhi
 # SPDX-License-Identifier: GPL-3.0-or-later
 
 """One OBJ per visual material. Dynamics come only from the source rigid bodies."""

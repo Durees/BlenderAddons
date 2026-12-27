@@ -1,3 +1,4 @@
+# Author: Yangzhi
 # SPDX-License-Identifier: GPL-3.0-or-later
 
 """Run only on a temporary .blend copy with factory defaults and autoexec off."""

@@ -1,3 +1,6 @@
+# Author: Yangzhi
+# SPDX-License-Identifier: MIT OR GPL-3.0-or-later
+
 """
 Material Connection Validator - Blender插件
 用于检测材质节点连接不正确的工具
@@ -5,7 +8,7 @@ Material Connection Validator - Blender插件
 
 bl_info = {
     "name": "Material Connection Validator",
-    "author": "Your Name",
+    "author": "Yangzhi",
     "version": (1, 0, 0),
     "blender": (3, 0, 0),
     "location": "View3D > Sidebar > Material Tools",

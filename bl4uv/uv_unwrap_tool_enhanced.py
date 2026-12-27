@@ -1,13 +1,16 @@
+# Author: Yangzhi
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """
 UV快速展开工具 - Blender插件（增强版）
 版本: 1.1.0
-作者: 基于URDF2Mesh UV处理器
+来源: 基于 URDF2Mesh Team 的 UV 处理器
 描述: 一键对选中的网格物体执行智能UV投影，支持批量处理和进度显示
 """
 
 bl_info = {
     "name": "UV快速展开工具（增强版）",
-    "author": "URDF2Mesh Team",
+    "author": "Yangzhi",
     "version": (1, 1, 0),
     "blender": (3, 0, 0),
     "location": "3D视图 > 侧边栏 > UV工具",
