@@ -441,6 +441,18 @@ class MATERIAL_OT_fix_missing_connections(Operator):
         
         return {'FINISHED'}
 
+class MATERIAL_OT_clear_results(Operator):
+    """清除验证结果"""
+    bl_idname = "material.clear_validation_results"
+    bl_label = "清除结果"
+    bl_description = "清除所有验证结果"
+    bl_options = {'REGISTER', 'UNDO'}
+
+    def execute(self, context):
+        context.scene.material_validator_results.clear()
+        self.report({'INFO'}, "已清除所有验证结果")
+        return {'FINISHED'}
+
 # ============================================================================
 # 用户界面
 # ============================================================================
@@ -524,4 +536,77 @@ class MATERIAL_PT_connection_validator(Panel):
                 scene,
                 "material_validator_results",
                 scene,
-                "material
+                "material_validator_active_index"
+            )
+
+            # 操作按钮
+            row = layout.row(align=True)
+            row.operator("material.fix_missing_connections",
+                        text="自动修复",
+                        icon='AUTO')
+
+            # 清除结果按钮
+            row.operator("material.clear_validation_results",
+                        text="清除结果",
+                        icon='TRASH')
+
+        # 帮助文本
+        if not scene.material_validator_results:
+            layout.separator()
+            help_box = layout.box()
+            help_box.label(text="使用说明:", icon='QUESTION')
+            help_col = help_box.column(align=True)
+            help_col.label(text="1. 点击'验证所有材质'开始检查")
+            help_col.label(text="2. 查看检测到的问题列表")
+            help_col.label(text="3. 点击节点名称可以快速定位")
+            help_col.label(text="4. 使用自动修复尝试解决问题")
+
+# ============================================================================
+# 注册和注销
+# ============================================================================
+
+classes = [
+    MaterialValidationResult,
+    MATERIAL_OT_validate_connections,
+    MATERIAL_OT_select_problem_node,
+    MATERIAL_OT_fix_missing_connections,
+    MATERIAL_OT_clear_results,
+    MATERIAL_UL_validation_results,
+    MATERIAL_PT_connection_validator,
+]
+
+def register():
+    """注册插件"""
+    # 注册所有类
+    for cls in classes:
+        bpy.utils.register_class(cls)
+
+    # 注册自定义属性
+    bpy.types.Scene.material_validator_results = CollectionProperty(
+        type=MaterialValidationResult
+    )
+    bpy.types.Scene.material_validator_show_details = BoolProperty(
+        name="显示详细信息",
+        default=False
+    )
+    bpy.types.Scene.material_validator_active_index = IntProperty(
+        name="活动索引",
+        default=0
+    )
+
+    print("Material Connection Validator 插件已注册")
+
+def unregister():
+    """注销插件"""
+    # 先移除对属性组的引用，再注销类。
+    del bpy.types.Scene.material_validator_results
+    del bpy.types.Scene.material_validator_show_details
+    del bpy.types.Scene.material_validator_active_index
+
+    for cls in reversed(classes):
+        bpy.utils.unregister_class(cls)
+
+    print("Material Connection Validator 插件已注销")
+
+if __name__ == "__main__":
+    register()

@@ -19,7 +19,9 @@
 
 ## 安装方法
 
-推荐使用下方的 ZIP 安装包。仓库中两个以 `_single.py` 结尾的旧脚本内容不完整，未包含在安装包中。
+推荐使用下方的 ZIP 安装包。如需兼容旧的单文件安装方式，可从仓库下载 [material_connection_validator_single.py](https://github.com/Durees/BlenderAddons/raw/refs/heads/main/Material/material_connection_validator_single.py) 或 [material_validator_single.py](https://github.com/Durees/BlenderAddons/raw/refs/heads/main/Material/material_validator_single.py)，安装时直接选择其中一个 Python 文件。
+
+两个单文件版本功能相同，与 ZIP 版共用操作符和面板标识。请只启用一个版本，切换前先停用当前版本。
 
 ### 方法一：通过 Blender 安装
 1. 下载 [material_connection_validator_v1.0.0_correct.zip](https://github.com/Durees/BlenderAddons/raw/refs/heads/main/Material/material_connection_validator_v1.0.0_correct.zip)，或在 Material 目录运行 `python3 create_zip.py` 生成安装包
@@ -138,6 +140,12 @@ material_connection_validator/
 运行测试脚本：
 ```bash
 blender --python test_material_validator.py
+```
+
+在仓库的 `Material` 目录运行以下命令，分别检查两个单文件版本的注册、结果列表绑定、连接检测、自动修复、清除结果和注销。测试会在独立的 Blender 后台进程中创建临时材质。
+
+```bash
+blender --background --factory-startup --python-exit-code 1 --python tests/check_single_files.py
 ```
 
 ## 兼容性
