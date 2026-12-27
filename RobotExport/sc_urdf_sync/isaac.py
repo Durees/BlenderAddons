@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Portable OpenUSD robot, with a binary look layer and an editable physics layer."""
 
 import math

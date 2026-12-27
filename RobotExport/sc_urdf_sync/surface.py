@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """UV preparation and texture extraction in a disposable Blender process."""
 
 from types import SimpleNamespace as Item

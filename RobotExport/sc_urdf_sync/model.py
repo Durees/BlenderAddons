@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """One zero-pose link graph, shared by USD and MJCF writers."""
 
 import json

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Conservative cleanup of CAD visual meshes. All distances are metres."""
 
 import math

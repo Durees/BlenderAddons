@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Phobos imports the rig once. Refresh preserves objects and animation."""
 
 import hashlib

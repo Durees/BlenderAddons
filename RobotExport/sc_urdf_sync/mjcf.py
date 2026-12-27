@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """One OBJ per visual material. Dynamics come only from the source rigid bodies."""
 
 import xml.etree.ElementTree as ET

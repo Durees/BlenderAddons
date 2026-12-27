@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Read-only preview on SolidCraft's documented local desktop control channel."""
 
 import socket
